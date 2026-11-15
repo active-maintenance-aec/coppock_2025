@@ -60,10 +60,10 @@ This repository recomputes Figure 1 and checks the prose of a four-page review a
 | Link | |
 |---|---|
 | Article | [10.1093/psquar/qqaf037](https://doi.org/10.1093/psquar/qqaf037) |
-| Data collection | UNC Dataverse, datasets listed in `original_manifest.csv`; the 2014 survey from the project archive, so a stranger cannot fetch it (`download_original.R`) |
+| Data collection | UNC Dataverse, datasets listed in `original_manifest.csv` (`download_original.R`) |
 | Errata | `coppock_2025_errata.pdf` |
 
-To reproduce, run `Rscript run_all.R`. It fetches the 11 deposited files, verifies them against `original_manifest.csv` on MD5 and byte size, recomputes the figure, builds the ground truth, and runs the gate. The figure positions come from `ground_truth/extract_figure_1.py`, which needs the article PDF as an argument. The PDF is not redistributed here.
+To reproduce, run `Rscript run_all.R`. It fetches the 12 deposited files, verifies them against `original_manifest.csv` on MD5 and byte size, recomputes the figure, builds the ground truth, and runs the gate. The figure positions come from `ground_truth/extract_figure_1.py`, which needs the article PDF as an argument. The PDF is not redistributed here.
 
 ```
 download_original.R, original_manifest.csv   the deposited surveys, not redistributed

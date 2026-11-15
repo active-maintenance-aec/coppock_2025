@@ -48,10 +48,10 @@ collection, and are released under CC0.
 | Link |  |
 |----|----|
 | Article | [10.1093/psquar/qqaf037](https://doi.org/10.1093/psquar/qqaf037) |
-| Data collection | UNC Dataverse, datasets listed in `original_manifest.csv`; the 2014 survey from the project archive, so a stranger cannot fetch it (`download_original.R`) |
+| Data collection | UNC Dataverse, datasets listed in `original_manifest.csv` (`download_original.R`) |
 | Errata | `coppock_2025_errata.pdf` |
 
-To reproduce, run `Rscript run_all.R`. It fetches the 11 deposited
+To reproduce, run `Rscript run_all.R`. It fetches the 12 deposited
 files, verifies them against `original_manifest.csv` on MD5 and byte
 size, recomputes the figure, builds the ground truth, and runs the gate.
 The figure positions come from `ground_truth/extract_figure_1.py`, which
