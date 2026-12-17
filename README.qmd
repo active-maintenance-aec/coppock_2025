@@ -8,6 +8,13 @@ format:
     toc: true
   pdf:
     output-file: coppock_2025_report.pdf
+    # Long file names in inline code have no break points, so they ran past the margin:
+    # allow a line break after every underscore, and let URLs break anywhere.
+    include-in-header:
+      text: |
+        \usepackage{xurl}
+        \let\oldunderscore\_
+        \renewcommand{\_}{\oldunderscore\allowbreak}
     toc: true
     toc-depth: 2
     number-sections: true
@@ -65,11 +72,19 @@ This repository recomputes Figure 1 and checks the prose of a four-page review a
 
 To reproduce, run `Rscript run_all.R`. It fetches the 12 deposited files, verifies them against `original_manifest.csv` on MD5 and byte size, recomputes the figure, builds the ground truth, and runs the gate. The figure positions come from `ground_truth/extract_figure_1.py`, which needs the article PDF as an argument. The PDF is not redistributed here.
 
+```{=latex}
+\begingroup\footnotesize
+```
+
 ```
 download_original.R, original_manifest.csv   the deposited surveys, not redistributed
 maintained/                                  the recomputation and in_text_claims.R
 ground_truth/                                the extraction, positions, ground truth, and gate
 errata.qmd, coppock_2025_errata.pdf          corrections to the article
+```
+
+```{=latex}
+\endgroup
 ```
 
 # Paper overview
