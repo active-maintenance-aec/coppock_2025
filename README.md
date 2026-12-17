@@ -194,9 +194,9 @@ panel (d) would not be caught here.
 
 # R environment
 
-| Package   | Version |
-|:----------|:--------|
-| R         | 4.6.2   |
-| tidyverse | 2.0.0   |
-| estimatr  | 2.0.1   |
-| haven     | 2.5.5   |
+| Package   | Version    |
+|:----------|:-----------|
+| R         | 4.6.1      |
+| tidyverse | 2.0.0      |
+| estimatr  | 2.0.1.9000 |
+| haven     | 2.5.5      |
